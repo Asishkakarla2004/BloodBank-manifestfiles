@@ -42,7 +42,7 @@ spec:
       spec:
         storageClassName: bank-storage
         accessModes:
-          - ReadWriteOnce      # EBS can attach to only ONE node at a time
+          - ReadWriteOnce      
         resources:
           requests:
             storage: 1Gi
